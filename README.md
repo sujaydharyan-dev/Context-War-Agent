@@ -26,4 +26,3 @@ A deterministic Next.js placement eligibility auditor built for the **Klymb Vibe
   ]
 }
 
-Built during the Klymb Vibe Code Hackathon using Google Antigravity (primary development), VS Code Copilot (GitHub push), and Google Gemini (debugging/review).
