@@ -24,4 +24,6 @@ A deterministic Next.js placement eligibility auditor built for the **Klymb Vibe
     { "id": "D1", "text": "Nexa final policy: requires a CGPA of at least 7.0 and zero active backlogs." },
     { "id": "D2", "text": "Nexa draft policy: requires a CGPA of at least 7.5." }
   ]
-}# Context-War-Agent
+}
+
+Built during the Klymb Vibe Code Hackathon using Google Antigravity (primary development), VS Code Copilot (GitHub push), and Google Gemini (debugging/review).
